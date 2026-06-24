@@ -1,0 +1,250 @@
+{
+  "menu": [
+    {
+      "id": "1",
+      "name": "Chicken Burger",
+      "price": "Rs. 250",
+      "category": "food",
+      "subcategory": "Burgers",
+      "description": "Juicy chicken patty with fresh lettuce, tomato and mayo sauce"
+    },
+    {
+      "id": "2",
+      "name": "Beef Burger",
+      "price": "Rs. 300",
+      "category": "food",
+      "subcategory": "Burgers",
+      "description": "Classic beef patty with melted cheese, pickles and mustard"
+    },
+    {
+      "id": "3",
+      "name": "Veggie Burger",
+      "price": "Rs. 200",
+      "category": "food",
+      "subcategory": "Burgers",
+      "description": "Crispy veggie patty with fresh vegetables and garlic sauce"
+    },
+    {
+      "id": "4",
+      "name": "Double Smash Burger",
+      "price": "Rs. 400",
+      "category": "food",
+      "subcategory": "Burgers",
+      "description": "Double smashed beef patty with double cheese and caramelized onions"
+    },
+    {
+      "id": "5",
+      "name": "BBQ Burger",
+      "price": "Rs. 350",
+      "category": "food",
+      "subcategory": "Burgers",
+      "description": "Smoky BBQ sauce with crispy onion rings and beef patty"
+    },
+    {
+      "id": "6",
+      "name": "Margherita Pizza",
+      "price": "Rs. 400",
+      "category": "food",
+      "subcategory": "Pizza",
+      "description": "Classic tomato sauce with fresh mozzarella and basil leaves"
+    },
+    {
+      "id": "7",
+      "name": "Pepperoni Pizza",
+      "price": "Rs. 500",
+      "category": "food",
+      "subcategory": "Pizza",
+      "description": "Loaded with pepperoni slices and melted mozzarella cheese"
+    },
+    {
+      "id": "8",
+      "name": "BBQ Chicken Pizza",
+      "price": "Rs. 550",
+      "category": "food",
+      "subcategory": "Pizza",
+      "description": "Smoky BBQ sauce with grilled chicken and red onions"
+    },
+    {
+      "id": "9",
+      "name": "Veggie Pizza",
+      "price": "Rs. 450",
+      "category": "food",
+      "subcategory": "Pizza",
+      "description": "Fresh bell peppers, mushrooms, olives and tomatoes on tomato base"
+    },
+    {
+      "id": "10",
+      "name": "Cheese Burst Pizza",
+      "price": "Rs. 600",
+      "category": "food",
+      "subcategory": "Pizza",
+      "description": "Cheese stuffed crust with extra mozzarella and garlic butter"
+    },
+    {
+      "id": "11",
+      "name": "Chicken Momo",
+      "price": "Rs. 150",
+      "category": "food",
+      "subcategory": "Momo",
+      "description": "Steamed dumplings filled with spiced minced chicken"
+    },
+    {
+      "id": "12",
+      "name": "Buff Momo",
+      "price": "Rs. 140",
+      "category": "food",
+      "subcategory": "Momo",
+      "description": "Traditional Nepali steamed buffalo momo with achar"
+    },
+    {
+      "id": "13",
+      "name": "Fried Momo",
+      "price": "Rs. 170",
+      "category": "food",
+      "subcategory": "Momo",
+      "description": "Crispy deep fried momo with spicy tomato achar"
+    },
+    {
+      "id": "14",
+      "name": "Paneer Momo",
+      "price": "Rs. 160",
+      "category": "food",
+      "subcategory": "Momo",
+      "description": "Soft steamed momo stuffed with spiced cottage cheese"
+    },
+    {
+      "id": "15",
+      "name": "C Momo",
+      "price": "Rs. 200",
+      "category": "food",
+      "subcategory": "Momo",
+      "description": "Momo tossed in spicy sauce with onions and capsicum"
+    },
+    {
+      "id": "16",
+      "name": "Chicken Fried Rice",
+      "price": "Rs. 220",
+      "category": "food",
+      "subcategory": "Rice Dishes",
+      "description": "Wok fried rice with chicken, eggs and mixed vegetables"
+    },
+    {
+      "id": "17",
+      "name": "Vegetable Fried Rice",
+      "price": "Rs. 180",
+      "category": "food",
+      "subcategory": "Rice Dishes",
+      "description": "Fried rice with fresh seasonal vegetables and soy sauce"
+    },
+    {
+      "id": "18",
+      "name": "Dal Bhat",
+      "price": "Rs. 200",
+      "category": "food",
+      "subcategory": "Rice Dishes",
+      "description": "Traditional Nepali set meal with rice, dal, tarkari and achar"
+    },
+    {
+      "id": "19",
+      "name": "Mushroom Rice",
+      "price": "Rs. 250",
+      "category": "food",
+      "subcategory": "Rice Dishes",
+      "description": "Aromatic rice cooked with fresh mushrooms and herbs"
+    },
+    {
+      "id": "20",
+      "name": "Egg Fried Rice",
+      "price": "Rs. 190",
+      "category": "food",
+      "subcategory": "Rice Dishes",
+      "description": "Classic fried rice with scrambled eggs and spring onions"
+    },
+    {
+      "id": "21",
+      "name": "Chicken Chowmein",
+      "price": "Rs. 180",
+      "category": "food",
+      "subcategory": "Noodles",
+      "description": "Stir fried noodles with chicken and fresh vegetables"
+    },
+    {
+      "id": "22",
+      "name": "Vegetable Chowmein",
+      "price": "Rs. 150",
+      "category": "food",
+      "subcategory": "Noodles",
+      "description": "Crispy stir fried noodles with seasonal vegetables"
+    },
+    {
+      "id": "23",
+      "name": "Thukpa",
+      "price": "Rs. 200",
+      "category": "food",
+      "subcategory": "Noodles",
+      "description": "Tibetan style noodle soup with vegetables and spices"
+    },
+    {
+      "id": "24",
+      "name": "Buff Chowmein",
+      "price": "Rs. 170",
+      "category": "food",
+      "subcategory": "Noodles",
+      "description": "Nepali style chowmein with buffalo meat and spices"
+    },
+    {
+      "id": "25",
+      "name": "Egg Noodles",
+      "price": "Rs. 160",
+      "category": "food",
+      "subcategory": "Noodles",
+      "description": "Stir fried egg noodles with soy sauce and vegetables"
+    },
+    {
+      "id": "26",
+      "name": "Coca Cola",
+      "price": "Rs. 80",
+      "category": "drinks",
+      "description": "Chilled refreshing cola drink"
+    },
+    {
+      "id": "27",
+      "name": "Mango Lassi",
+      "price": "Rs. 120",
+      "category": "drinks",
+      "description": "Creamy mango yogurt drink"
+    },
+    {
+      "id": "28",
+      "name": "Lemon Soda",
+      "price": "Rs. 90",
+      "category": "drinks",
+      "description": "Fresh lemon juice with sparkling soda and mint"
+    },
+    {
+      "id": "29",
+      "name": "Masala Tea",
+      "price": "Rs. 60",
+      "category": "drinks",
+      "description": "Spiced Nepali tea with ginger, cardamom and milk"
+    },
+    {
+      "id": "30",
+      "name": "Fresh Orange Juice",
+      "price": "Rs. 150",
+      "category": "drinks",
+      "description": "Freshly squeezed orange juice served chilled"
+    },
+    {
+      "name": "Mutton Burger",
+      "price": "Rs. 550",
+      "category": "food",
+      "subcategory": "Burgers",
+      "description": "Juicy mutton patty with fresh lettuce, tomato and mayo sauce",
+      "id": "8MVmzHzl7Qg"
+    }
+  ],
+  "orders": [],
+  "users": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
